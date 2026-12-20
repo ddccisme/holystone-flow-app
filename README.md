@@ -1,3 +1,5 @@
+> `holystone-flow-app` 是「天外来石（Holy Stone）」品牌版源码仓库，基于开源项目 [Toonflow](https://github.com/HBAI-Ltd/Toonflow-app)（[MIT 许可证](./LICENSE)）修改，保留上游版权与许可声明。
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Toonflow&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Toonflow" width="100%" />
 
 <p>
